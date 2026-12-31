@@ -451,7 +451,7 @@ if a and b;
 if Baiduobang_Oct_Promo ="有促销" or Baiduobang_Nov_Promo = "有促销" then Baiduobang_Promo = "有促销";
 else Baiduobang_Promo= "无促销";
 
-if Competitor_Oct_Promo = "有促销"  or Competitor_Oct_Promo = "有促销" then Competitor_Promo = "有促销";
+if Competitor_Oct_Promo = "有促销"  or Competitor_Nov_Promo = "有促销" then Competitor_Promo = "有促销";
 else Competitor_Promo = "无促销";
 
 if Store_Oct_Promo = "有促销"  or  Store_Nov_Promo = "有促销" then Store_Promo = "有促销";
